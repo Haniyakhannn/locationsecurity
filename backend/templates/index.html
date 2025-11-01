@@ -1,0 +1,48 @@
+{% load static %}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Pastel Vibes</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+  <link rel="icon" href="{% static 'favicon.ico' %}" type="image/x-icon">
+</head>
+<body class="home-body">
+  <!-- Navbar -->
+  <nav class="navbar">
+    <img src="{% static 'images/logo.png' %}" alt="Logo" class="logo-img">
+    <h2 class="logo">🌸 Pastel Vibes</h2>
+    <button class="logout-btn" onclick="goHome()">Logout</button>
+  </nav>
+
+  <!-- Main content -->
+  <main class="home-container">
+    <div class="welcome-card">
+      <h1>Welcome, Beautiful Soul 🌷</h1>
+      <p>We’re so happy to see you here. Take a deep breath and enjoy the calm.</p>
+      <button class="btn explore-btn" onclick="explore()">✨ Explore More</button>
+      <div class="auth-buttons">
+        <button class="btn login-btn" onclick="goToLogin()">Login</button>
+        <button class="btn register-btn" onclick="goToRegister()">Register</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 Pastel Vibes. All rights reserved 🌸</p>
+  </footer>
+
+  <!-- JS Files -->
+  <script src="{% static 'js/main.js' %}"></script>
+  <script src="{% static 'js/auth.js' %}"></script>
+  <script>
+    function explore() {
+      alert("More features coming soon 🌈");
+    }
+  </script>
+</body>
+</html>

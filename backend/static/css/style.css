@@ -1,0 +1,333 @@
+
+/* --- PASTEL THEME --- */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f9d5e5, #fcefee, #c9e4de);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* --- LOGIN CARD --- */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.login-card {
+  background: #ffffffcc;
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 40px 50px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  transition: all 0.3s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-5px);
+}
+
+/* --- HEADINGS --- */
+h1 {
+  font-size: 2rem;
+  color: #4c4c4c;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+/* --- INPUTS --- */
+.input-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  color: #555;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid #e8c7de;
+  border-radius: 10px;
+  outline: none;
+  background-color: #fffafc;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #e49ab0;
+  background-color: #fff;
+}
+
+/* --- BUTTON --- */
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #f8a1d1, #a1eafb);
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1rem;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #f78fb3, #8ddad5);
+  transform: scale(1.02);
+}
+
+/* --- SIGNUP LINK --- */
+.signup-text {
+  margin-top: 20px;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.signup-text a {
+  color: #f78fb3;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}
+/* --- NAVBAR --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff8fa;
+  padding: 15px 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  color: #f78fb3;
+  font-weight: bold;
+}
+
+.logout-btn {
+  background: #f8a1d1;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  padding: 10px 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #f78fb3;
+}
+
+/* --- HOME PAGE --- */
+.home-body {
+  background: linear-gradient(135deg, #f9d5e5, #fcefee, #c9e4de);
+  min-height: 100vh;
+  margin: 0;
+  padding-top: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.welcome-card {
+  background: #ffffffcc;
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 50px 60px;
+  text-align: center;
+  max-width: 600px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.welcome-card h1 {
+  color: #4c4c4c;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.welcome-card p {
+  color: #777;
+  font-size: 1rem;
+  margin-bottom: 30px;
+}
+
+.explore-btn {
+  background: linear-gradient(135deg, #a1eafb, #f8a1d1);
+  border: none;
+  border-radius: 10px;
+  padding: 12px 24px;
+  font-weight: 600;
+  color: white;
+  transition: 0.3s;
+}
+
+.explore-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #8ddad5, #f78fb3);
+}
+/* --- LANDING PAGE --- */
+.landing-body {
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #444;
+  font-family: "Poppins", sans-serif;
+}
+
+.landing-container {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 60px 80px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(12px);
+}
+
+.landing-title {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.landing-subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.get-started {
+  background: linear-gradient(135deg, #a1eafb, #f8a1d1);
+  border: none;
+  border-radius: 10px;
+  padding: 12px 28px;
+  font-size: 1rem;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.get-started:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #8ddad5, #f78fb3);
+}
+/* --- AUTH PAGES (Login / Register) --- */
+.auth-body {
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.auth-box {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 360px;
+  backdrop-filter: blur(12px);
+}
+
+.auth-title {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.auth-subtitle {
+  color: #666;
+  margin-bottom: 25px;
+  font-size: 0.95rem;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+.auth-box input:focus {
+  border-color: #a1c4fd;
+  outline: none;
+  box-shadow: 0 0 6px rgba(161,196,253,0.4);
+}
+
+.pastel-btn {
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  width: 100%;
+  margin-top: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pastel-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.auth-switch {
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+.auth-switch a {
+  color: #a1c4fd;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-switch a:hover {
+  text-decoration: underline;
+}
+
+.error-text {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
